@@ -1,9 +1,15 @@
 # My Scroll Report
 
-My Scroll Report is a project for making sense of your own social media activity, starting with TikTok.
+**Your TikTok viewing history, made easier to understand.**
 
-We’re building a way to turn your TikTok data export into a personal recap in your browser, without creating an account or uploading your archive.
+Turn your own TikTok data export into a personal activity recap. Your file stays in your browser: no account and no archive upload.
 
-**In development.** The first guide explains how to request and download your TikTok data. Import and reporting are not available yet.
+**[Open My Scroll Report](https://myscrollreport.com/)** · [Get your TikTok data](https://myscrollreport.com/tiktok/) · [Open the recap](https://myscrollreport.com/tiktok/recap/)
+
+### How it works
+
+1. Follow the guide to request a copy of your TikTok data.
+2. Choose a supported JSON export on your device.
+3. Explore your viewing activity and filter it by date.
 
 My Scroll Report is independent and is not affiliated with TikTok.
