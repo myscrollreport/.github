@@ -1,15 +1,14 @@
 # My Scroll Report
 
-**Your TikTok viewing history, made easier to understand.**
+Explore your TikTok and Instagram activity by day. Open selected files in your browser, choose a date range and see which days were busiest. Your files stay on your device. You don’t need a My Scroll Report account.
 
-Turn your own TikTok data export into a personal activity recap. Your file stays in your browser: no account and no archive upload.
+**[Open My Scroll Report](https://myscrollreport.com/)**
 
-**[Open My Scroll Report](https://myscrollreport.com/)** · [Get your TikTok data](https://myscrollreport.com/tiktok/) · [Open the recap](https://myscrollreport.com/tiktok/recap/)
+| Platform | What you can explore | Get started |
+| --- | --- | --- |
+| TikTok | Watch history entries and active days from a supported JSON export | [Export guide](https://myscrollreport.com/tiktok/) · [Open report](https://myscrollreport.com/tiktok/recap/) |
+| Instagram (experimental) | Saved items and comments from JSON, or video and post views from supported English HTML files | [Export guide](https://myscrollreport.com/instagram/) · [Open report](https://myscrollreport.com/instagram/recap/) |
 
-### How it works
+Extract compressed downloads first. Only select files listed in the guide. Results reflect the records available in those files. A viewing entry does not tell us how long you watched. Clear the report or reload the page to start over.
 
-1. Follow the guide to request a copy of your TikTok data.
-2. Choose a supported JSON export on your device.
-3. Explore your viewing activity and filter it by date.
-
-My Scroll Report is independent and is not affiliated with TikTok.
+My Scroll Report is independent and has no affiliation with TikTok or Meta.
